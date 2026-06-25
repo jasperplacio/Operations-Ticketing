@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(mkdir -p \"/Users/jasper/Desktop/Ops Ticketing System/ticketflow/app/dashboard\" \"/Users/jasper/Desktop/Ops Ticketing System/ticketflow/app/tickets\" \"/Users/jasper/Desktop/Ops Ticketing System/ticketflow/app/tickets/[id]\" \"/Users/jasper/Desktop/Ops Ticketing System/ticketflow/app/reports\" \"/Users/jasper/Desktop/Ops Ticketing System/ticketflow/app/team\")",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3456/)",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Bash(curl -s http://localhost:3456/dashboard)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3456/tickets)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3456/reports)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3456/team)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\('scripts',{}\\), indent=2\\)\\)\")",
+      "Bash(mkdir -p \"/Users/jasper/Desktop/Ops Ticketing System/.claude\" && ls \"/Users/jasper/Desktop/Ops Ticketing System/.claude/\" 2>/dev/null)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(kill 89998)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
